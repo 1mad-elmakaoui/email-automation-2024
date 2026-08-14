@@ -1,0 +1,10 @@
+Bonjour {{ name }},
+
+Ceci est un rappel concernant l’action interne en attente pour le département {{ department }}.
+
+Veuillez effectuer l’action requise avant le {{ deadline }}.
+
+Si vous avez déjà effectué cette action, veuillez ne pas tenir compte de ce message.
+
+Cordialement,
+{{ sender_name }}

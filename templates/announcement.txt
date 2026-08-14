@@ -1,0 +1,8 @@
+Bonjour {{ name }},
+
+Nous souhaitons partager une annonce interne avec le département {{ department }}.
+
+Veuillez consulter les informations pertinentes et prendre toute mesure requise avant le {{ deadline }}.
+
+Cordialement,
+{{ sender_name }}
